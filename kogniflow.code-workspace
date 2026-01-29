@@ -1,0 +1,49 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../etc_apache2"
+		},
+		{
+			"path": "../../etc_letsencrypt"
+		},
+		{
+			"path": "../../../home/waldm/ssh_exchange"
+		},
+		{
+			"path": "../../logs",
+			"name": "/data/logs"
+		}
+	],
+	"settings": {
+		"window.titleBarStyle": "custom",
+		"window.title": " ${rootName}${separator}${appName}${separator}Projekt: ${dirty}${activeEditorShort}",
+		"files.exclude": {
+			"**/.git": false
+		},
+		"search.exclude": {
+			"**/node_modules": true,
+			"**/.git": true
+		},
+		"workbench.colorCustomizations": {
+			"titleBar.activeBackground": "#1F8A2E",
+			"titleBar.activeForeground": "#FFFFFF",
+			"titleBar.inactiveBackground": "#1F8A2ECC",
+			"titleBar.inactiveForeground": "#FFFFFFCC",
+			"activityBar.background": "#1F8A2E",
+			"activityBar.foreground": "#FFFFFF",
+			"activityBar.inactiveForeground": "#DFF6E0FF",
+			"activityBarBadge.background": "#2ECC71",
+			"activityBarBadge.foreground": "#07270A",
+			"statusBar.background": "#1F8A2E",
+			"statusBar.foreground": "#FFFFFF",
+			"statusBarItem.hoverBackground": "#2A8A3A",
+			"editorGroup.border": "#1ABC9C",
+			"panel.border": "#1ABC9C",
+			"sideBar.border": "#1ABC9C",
+			"editor.lineHighlightBorder": "#1ABC9C30"
+		}
+	}
+}
